@@ -1,3 +1,4 @@
+
 # Crystal Guideline — 8 Ball Pool Android
 
 Aim assistant mod for 8 Ball Pool mobile (arm64-v8a).  
